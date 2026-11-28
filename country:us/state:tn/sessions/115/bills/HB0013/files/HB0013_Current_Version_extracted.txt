@@ -1,0 +1,32 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 13
+By Warner
+AN ACT to amend Tennessee Code Annotated, Title 67,
+Chapter 6, relative to food and food ingredients.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 67-6-228(a), is amended by deleting
+"Notwithstanding any provision of this part to the contrary, except as otherwise provided in
+subsection (b)," and substituting "Notwithstanding this part to the contrary, except as otherwise
+provided in subsections (b) and (c),".
+SECTION 2. Tennessee Code Annotated, Section 67-6-228(c), is amended by adding
+the following as a new subsection:
+(c) The retail sale of food and food ingredients sold as the following is exempt
+from the tax levied under this chapter:
+(1) Fresh or frozen produce;
+(2) Fresh or frozen poultry, fish, and lean cuts of raw meat;
+(3) Eggs;
+(4) Dairy;
+(5) Whole grains;
+(6) Plant-based proteins, including dried or canned legumes; and
+(7) Bread.
+SECTION 3. This act takes effect July 1, 2027, the public welfare requiring it.
+HB0013
+000431
+- 1 -

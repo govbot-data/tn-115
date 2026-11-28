@@ -1,0 +1,237 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+
+================================================================================
+
+SENATE BILL 3
+By Walley
+HOUSE BILL 19
+By Jones R
+AN ACT to amend Tennessee Code Annotated, Section 1-
+3-105; Title 10; Title 43 and Title 47, relative to
+agricultural data.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 43, is amended by adding the following
+as a new chapter:
+43-41-101. Short Title.
+This chapter is known and may be cited as the "Agricultural Data Privacy Act."
+43-41-102. Definitions.
+As used in this chapter:
+(1) "Affiliate" means a person who directly or indirectly controls, is
+controlled by, or is under common control with a controller or processor;
+(2) "Aggregated data" means agricultural data that has been combined
+with other data from one (1) or more other sources and summarized so that the
+resulting data cannot reasonably be linked to an identified or identifiable
+agricultural producer, farm, parcel, device, or equipment;
+(3) "Agricultural data":
+(A) Means any of the following that is collected, produced, or
+generated in this state and is linked or reasonably linked to an identified
+or reasonably identifiable agricultural producer:
+(i) Agronomic data;
+(ii) Climate and weather data;
+(iii) Land data;
+HB0019
+000157
+- 1 -
+
+(iv) Livestock data;
+(v) Management data; and
+(vi) Sustainability data; and
+(B) Does not include:
+(i) Aggregated data;
+(ii) Derived data; and
+(iii) Any data that is described in subdivisions (3)(a)(i)-(vi)
+that would otherwise qualify as agricultural data, if such data is
+made available to the general public by an agency as defined in §
+4-5-102;
+(4) "Agricultural producer" means the owner, lessee, or renter of the
+farm, livestock, land, device, or equipment from which agricultural data
+originates;
+(5) "Agronomic data" means information relating to soil management or
+crop production, including data relating to any crop, field, planting activity, seed
+type, yield, disease and pest management, fertilizer type or application, or
+prescription;
+(6) "Climate and weather data":
+(A) Means information regarding the conditions of the atmosphere
+at a place and time and how such conditions generally prevail in such
+place over a long period of time that is collected, produced, or generated
+by the equipment of an agricultural producer or by devices located on the
+land of an agricultural producer;
+(B) Includes precipitation type and amount, wind speed and
+direction, and temperature; and
+- 2 - 000157
+
+(C) Does not include information that is made available to the
+general public by a public source;
+(7) "Controller" means a person who, alone or jointly with others,
+determines the purpose and means of processing agricultural data;
+(8) "Derived data":
+(A) Means data that has been significantly modified, processed,
+analyzed, or compiled; and
+(B) Includes agronomic insights, reports, and predictive models;
+(9) "Land data" means information regarding the physical attributes of a
+parcel of land, including the types and fertility of soils, the topography, elevation,
+watershed, and drainage of such parcel, and geospatial information regarding
+such parcel;
+(10) "Livestock data" means information regarding the production of
+animals by an agricultural producer, including animal identification practices,
+pedigree information, genetic information, and feed consumption information;
+(11) "Management data":
+(A) Means information regarding the management of an
+agricultural producer's agricultural operations; and
+(B) Includes:
+(i) The finances, taxes, and employment of the agricultural
+producer;
+(ii) The price received or paid for any commodity;
+(iii) Data regarding the compliance of the agricultural
+producer with state or federal law;
+- 3 - 000157
+
+(iv) Data regarding the supply chain for a commodity that
+is produced or used by the agricultural producer; and
+(v) Information regarding the tillage and conservation
+practices of the agricultural producer;
+(12) "Processor" means a person who processes agricultural data on
+behalf of a controller;
+(13) "Sale of agricultural data":
+(A) Means the exchange of agricultural data for monetary or other
+valuable consideration by a controller or processor to a third party; and
+(B) Does not include:
+(i) Disclosure or transfer of agricultural data to a processor
+by a controller;
+(ii) Use of agricultural data by a processor, if such use is
+authorized by a controller;
+(iii) Disclosure, transfer, or use of agricultural data for the
+purpose of a controller or processor providing a service to an
+agricultural producer;
+(iv) Disclosure, transfer, or use of agricultural data to an
+affiliate of the controller or processor;
+(v) Disclosure that is expressly directed, initiated, or
+authorized in writing by an agricultural producer to a designated
+third party, including any input provider, advisor, lender, insurer,
+cooperative, or digital platform chosen by the producer;
+(vi) Disclosure that is required by a state or federal law,
+rule, regulation, subpoena, or court order;
+- 4 - 000157
+
+(vii) Disclosure of information that an agricultural producer:
+(a) Intentionally made available to the general
+public through a mass media channel; and
+(b) Did not restrict to a specific audience;
+(viii) Disclosure or transfer of agricultural data by a
+controller to a third party as an asset in which the third party
+assumes control of all or a part of the controller's assets and that
+is part of a proposed or actual:
+(a) Merger;
+(b) Acquisition;
+(c) Bankruptcy; or
+(d) Transaction; or
+(ix) Disclosure, transfer, or use that is reasonably
+necessary to detect, prevent, or respond to any fraud, abuse,
+cybersecurity threat, illegal conduct, data integrity issue, or
+equipment misuse;
+(14) "Service" means any service that is provided by a controller or
+processor to an agricultural producer and that may be used to maintain,
+diagnose, repair, support, secure, improve, or provide any equipment, software,
+device, technology, product, or service to the agricultural producer, including any
+telematic service, remote diagnostic, predictive maintenance, warranty
+administration, safety notification, recall activity, cybersecurity service, product
+improvement, quality improvement, system performance enhancement, internal
+algorithm training, over-the-air update, or purchase of a commodity from the
+agricultural producer; and
+- 5 - 000157
+
+(15) "Sustainability data" means information regarding greenhouse gas
+emissions, carbon sequestration, and water-quality impact, and any other
+environmental or conservation practice used to verify sustainability claims.
+43-41-103. Right of control.
+(a) As used in this section, "control" means a person has the power to:
+(1) Avail substantially all of the benefits from agricultural data;
+(2) Prevent other persons from availing substantially all of the benefits
+from agricultural data; and
+(3) Transfer a power described in subdivision (a)(1) or (2) to another
+person.
+(b) An agricultural producer is the owner, and has control, of the agricultural data
+that originates from the farm, land, device, or equipment of the agricultural producer.
+(c) A controller or processor that collects, stores, or uses agricultural data has a
+nonexclusive right of control over the agricultural data solely for the purpose of providing
+services, maintaining equipment, or performing data processing authorized by the
+agricultural producer.
+(d) The nonexclusive right of control that is granted to a controller or processor
+under subsection (c) does not include the power to engage in the sale of such
+agricultural data.
+43-41-104. Sale of agricultural data.
+(a) A controller or processor shall not sell agricultural data without the written
+consent of the agricultural producer.
+(b) Written consent for the sale of agricultural data must be obtained through a
+clear and conspicuous disclosure that is separate from the primary terms of service or
+data use agreement.
+- 6 - 000157
+
+43-41-105. Contract terms.
+(a) A contract entered into or renewed on or after July 1, 2027, involving the
+collection or processing of agricultural data in this state must state that the controller or
+processor is prohibited from engaging in the sale of such agricultural data without the
+written consent of the agricultural producer.
+(b) Any contract provision that waives or limits the requirements of this chapter is
+contrary to public policy and is void and unenforceable.
+43-41-106. Agricultural data security.
+A controller or processor in custody or possession of agricultural data shall
+establish, implement, and maintain administrative, technical, and physical data security
+practices, which take into account the volume and nature of the agricultural data, to
+protect:
+(1) The confidentiality, integrity, and accessibility of such agricultural
+data; and
+(2) Against unauthorized access, use, disclosure, modification, or loss of
+such agricultural data.
+43-41-107. Actions of the attorney general and reporter.
+(a) The attorney general and reporter may bring an action for the following
+against a controller or processor that violates this chapter:
+(1) Injunctive relief; or
+(2) A civil penalty in the amount of one thousand dollars ($1,000) for
+each violation. Penalties imposed under this chapter must be deposited into the
+state general fund.
+- 7 - 000157
+
+(b) This chapter does not create a private cause of action. The authority granted
+to the attorney general and reporter under subsection (a) is the exclusive remedy for a
+violation of this chapter.
+(c)
+(1) Prior to bringing an action to recover a civil penalty for a violation of §
+43-41-105 or § 43-41-106, the attorney general and reporter shall provide the
+controller or processor with a written notice that identifies the specific provision of
+§ 43-41-105 or § 43-41-106 that was violated.
+(2) The attorney general and reporter shall not bring an action for a civil
+penalty if, within forty-five (45) days immediately following receipt of the written
+notice required by subdivision (c)(1), the controller or processor:
+(A) Cures the violation; and
+(B) Provides the attorney general and reporter with a written
+statement that each violation stated in the written notice required by
+subdivision (c)(1) has been cured and that such controller or processor
+will refrain from further violations of this chapter.
+(3) Subdivisions (c)(1) and (2) do not apply to a violation of § 43-41-104.
+43-41-108. Construction.
+This chapter does not:
+(1) Limit or supersede a duty or obligation that is imposed by any federal
+law or any other law of this state; or
+(2) Impair, supersede, or otherwise affect the terms of a valid contract
+that is in effect prior to July 1, 2027.
+SECTION 2 Tennessee Code Annotated, Section 10-7-504, is amended by adding the
+following as a new subsection:
+- 8 - 000157
+
+( ) Agricultural data, as defined in § 43-41-102, is confidential and not open to
+public inspection unless:
+(1) Prior written consent has been obtained from the owner of such
+agricultural data;
+(2) The agricultural data is publicly disclosed in open court, an open
+administrative proceeding, or a public meeting; or
+(3) A public entity discloses the agricultural data pursuant to federal law
+or a law of this state.
+SECTION 3. The headings in this act are for reference purposes only and do not
+constitute a part of the law enacted by this act. However, the Tennessee Code Commission is
+requested to include the headings in any compilation or publication containing this act.
+SECTION 4. This act takes effect July 1, 2027, the public welfare requiring it.
+- 9 - 000157

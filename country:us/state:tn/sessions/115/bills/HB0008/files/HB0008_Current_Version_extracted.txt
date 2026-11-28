@@ -1,0 +1,23 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 8
+By Raper
+AN ACT to amend Tennessee Code Annotated, Title 55,
+Chapter 10, Part 4 and Title 57, relative to beer.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 55-10-416(a)(2), is amended by
+redesignating subdivisions (A)-(C) as subdivisions (B)-(D) and adding the following new
+subdivision (A):
+(A) "Beer" does not include a beverage with an alcohol content of less than one-
+half of one percent (0.5%) alcohol by volume;
+SECTION 2. This act takes effect July 1, 2027, the public welfare requiring it, and
+applies to acts or omissions occurring on or after July 1, 2027.
+HB0008
+000107
+- 1 -

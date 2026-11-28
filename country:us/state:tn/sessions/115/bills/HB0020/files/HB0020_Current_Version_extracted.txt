@@ -1,0 +1,120 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 20
+By Jones R
+AN ACT to amend Tennessee Code Annotated, Title 56,
+Chapter 2, Part 1, relative to rental home
+marketplace guarantees.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 56, Chapter 2, Part 1, is amended by
+adding the following as a new section:
+(a) As used in this section:
+(1) "Platform contract holder" means a platform user who is the
+beneficiary or holder of a rental home marketplace guarantee;
+(2) "Provider" means:
+(A) A rental home marketplace; or
+(B) An affiliate or representative of a rental home marketplace,
+who issues or offers and administers, either directly or through a third
+party, a rental home marketplace guarantee;
+(3) "Reimbursement insurance policy" means a policy of insurance
+issued to a provider and pursuant to which the insurer agrees, for the benefit of
+platform contract holders, to discharge all of the obligations and liabilities of the
+provider under the terms of the rental home marketplace guarantee in the event
+of default or nonperformance of the provider under the rental home marketplace
+guarantee;
+(4) "Rental home marketplace" means a person, firm, or corporation that:
+(A) Provides an online application, software, website, system, or
+other medium through which a property is advertised or offered to the
+HB0020
+000120
+- 1 -
+
+public as available in this state and that connects platform users to enable
+them to share property;
+(B) Provides, directly or indirectly, or maintains a platform for
+services by transmitting or otherwise communicating the offer or
+acceptance of a transaction between two (2) platform users, or owns or
+operates the electronic infrastructure or technology that brings two (2) or
+more platform users together;
+(C) Engages in the sale or offering of a rental home marketplace
+guarantee only in a manner that is ancillary to the conduct of its primary
+legitimate business or activity; and
+(D) Is not a local or state governmental entity or vendor; and
+(5) "Rental home marketplace guarantee" means a contract or
+agreement issued in connection with a rental home marketplace, whether or not
+for a separately stated consideration, to reimburse a user sharing property for
+any damages for which a renter is responsible under the rental home
+marketplace's terms of service, with or without additional provision for incidental
+payment of indemnity.
+(b) Except as provided in this section, the marketing, sale, offering for sale,
+issuance, making, proposing to make, and administration of a rental home marketplace
+guarantee is not transacting insurance business and is exempt from regulation as
+insurance.
+(c) A provider shall:
+(1) Insure rental home marketplace guarantees under a reimbursement
+insurance policy issued and underwritten by an insurer authorized to transact
+insurance in this state, or issued pursuant to chapter 14 of this title, for which the
+- 2 - 000120
+
+insurer agrees, for the benefit of platform contract holders, to discharge all of the
+obligations and liabilities of the provider of the rental home marketplace
+guarantee under the terms of the rental home marketplace guarantee in the
+event of nonperformance by such provider;
+(2) Include a statement within the rental home marketplace guarantee
+terms in substantially the following form: "This agreement is not an insurance
+contract";
+(3) Clearly specify the terms of and any limitations, conditions,
+exceptions, or exclusions for the rental home marketplace guarantee within the
+rental home marketplace guarantee terms;
+(4) Make the rental home marketplace guarantee terms available on the
+provider's website;
+(5) Not make, permit, or cause to be made any false or misleading
+statement, or deliberately omit any material statement that would be considered
+misleading if omitted, in connection with the offer or advertisement of a rental
+home marketplace guarantee; and
+(6) File a registration on a form and at a fee prescribed by the
+commissioner.
+(d) A rental home marketplace guarantee must contain a statement in
+substantially the following form:
+"Obligations of the provider are backed under a reimbursement insurance
+policy. If the provider is unable or fails to perform on its contractual
+obligation under a rental home marketplace guarantee within one
+hundred eighty (180) days after proof of loss has been filed, a platform
+- 3 - 000120
+
+user is entitled to make a claim directly against the insurance company,
+subject to the terms of the policy."
+(e) A reimbursement insurance policy insuring rental home marketplace
+guarantees offered in this state must clearly state that, upon default or nonperformance
+of the provider under the rental home marketplace guarantee, the insurer that issued the
+policy must pay on behalf of the provider any sums the provider is obligated to pay
+according to the rental home marketplace guarantee.
+(f) A provider is considered to be the agent of the insurer that issued the
+reimbursement insurance policy. The insurer retains the right to seek indemnification or
+subrogation from the provider if the insurer pays or is obligated to pay sums to the
+platform contract holder that the provider was obligated to pay under the rental home
+marketplace guarantee. This section does not prevent or limit the insurer's right to seek
+indemnification or subrogation.
+(g) A reimbursement insurance policy is subject to the laws and regulations
+governing termination and nonrenewal of insurance policies in this state. The
+termination of a reimbursement insurance policy does not reduce the issuer's
+responsibility for a rental home marketplace guarantee issued by a provider prior to the
+effective date of the termination.
+(h)
+(1) When necessary or appropriate to enforce this section, the
+commissioner of commerce and insurance may take action pursuant to §§ 56-2-
+302 - 56-2-305.
+(2) The commissioner may promulgate rules to effectuate this section.
+The rules must be promulgated in accordance with the Uniform Administrative
+Procedures Act, compiled in title 4, chapter 5.
+- 4 - 000120
+
+SECTION 2. This act takes effect July 1, 2027, the public welfare requiring it, and
+applies to agreements entered into and conduct occurring on or after that date.
+- 5 - 000120

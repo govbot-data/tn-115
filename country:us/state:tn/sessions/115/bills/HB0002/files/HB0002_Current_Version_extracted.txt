@@ -1,0 +1,129 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 2
+By Todd
+AN ACT to amend Tennessee Code Annotated, Title 4,
+Chapter 5, Part 2 and Title 68, relative to water
+quality.
+WHEREAS, endocrine-disrupting chemicals, including pharmaceuticals, are coming
+under extreme scrutiny given their potential for harm, a reality demonstrated in several scientific
+research studies, one of which summarizes that exposure to endocrine-disrupting chemicals "is
+identified as a significant risk factor for decreased fertility in wildlife and humans"; and
+WHEREAS, various pharmaceuticals are among the potential endocrine-disrupting
+chemicals. These chemical compounds and their active metabolites enter wastewater systems
+via human excretion and flushing of unwanted pills. Some also enter wastewater systems via
+biomedical waste that is disposed of in such wastewater systems; and
+WHEREAS, the active metabolites of these pharmaceuticals may interfere with natural
+hormonal processes in wildlife and humans, rendering them contaminants of emerging concern,
+posing potential risks to public health and the environment; and
+WHEREAS, the Safe Drinking Water Act authorizes the United States Environmental
+Protection Agency to establish standards for public drinking water systems and delegates the
+authority to enforce the standards to states acting through state drinking water program
+agencies, including the Tennessee Department of Environment and Conservation; now,
+therefore,
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. This act may be cited as the "Endocrine-Disrupting Pharmaceuticals Water
+Safety Act."
+SECTION 2. Tennessee Code Annotated, Title 68, Chapter 221, Part 7, is amended by
+adding the following as a new section:
+HB0002
+000076
+- 1 -
+
+68-221-722.
+(a) As used in this section:
+(1) "Active metabolites" means all active compounds of a pharmaceutical
+drug that retain the therapeutic effects of the parent pharmaceutical after being
+metabolized in the human body;
+(2) "Biomedical waste":
+(A) Means solid or liquid waste generated that may present a
+threat of infection to humans; and
+(B) Includes, but is not limited to:
+(i) Nonliquid human tissue and body parts;
+(ii) Laboratory and veterinary waste that contains human-
+disease-causing agents;
+(iii) Human blood, blood products, and body fluids; and
+(iv) Other materials that represent a significant risk of
+infection to humans, as determined by the department;
+(3) "Endocrine-disrupting pharmaceutical" means a pharmaceutical that
+interferes with natural hormonal processes;
+(4) "Endocrine-disrupting pharmaceuticals of concern" means the
+endocrine-disrupting pharmaceuticals that are selected by the department under
+subdivision (b)(2); and
+(5) "Wastewater facility" has the same meaning as defined in § 68-221-
+1003.
+(b)
+- 2 - 000076
+
+(1) Within one hundred eighty (180) days immediately following the
+effective date of this act, the department shall determine and compile a list of
+pharmaceuticals that:
+(A) May be entering waters; and
+(B) Meet one (1) or more of the following criteria:
+(i) Form active metabolites;
+(ii) Act as endocrine-disruptors; and
+(iii) Generate biomedical waste.
+(2) From the list compiled pursuant to subdivision (b)(1), the department
+shall select no less than three (3), and no more than five (5), pharmaceuticals
+that most merit further research and investigation based on current scientific
+findings regarding the known or potential ability of the pharmaceuticals to harm
+wildlife and humans.
+(3) The department may update the list required by subdivision (b)(1) and
+revise the pharmaceuticals selected pursuant to subdivision (b)(2) based on
+changes in scientific data.
+(c)
+(1) Each public water system and wastewater facility shall conduct
+quarterly testing on influent and effluent waters at their respective water or
+wastewater treatment facilities for the presence of endocrine-disrupting
+pharmaceuticals of concern and their active metabolites.
+(2) The testing required by subdivision (c)(1) must be:
+(A) Conducted using analytical methods approved by the
+department;
+- 3 - 000076
+
+(B) Performed by laboratories certified by the department's
+division of water resources laboratory certification program; and
+(C) Measured and reported in parts per trillion (PPT).
+(3) Each public water system and wastewater facility shall submit the
+results of the tests required by subdivision (c)(2) to the department within thirty
+(30) days of sampling. The department shall publish on the department's website
+annual contaminant level summaries of endocrine-disrupting pharmaceuticals of
+concern detected in waters. The department shall provide the annual
+contaminant level summaries to the chief clerk of each chamber of the general
+assembly and the legislative librarian as soon as practicable.
+(4) Within fifteen (15) days immediately following receipt of test results
+indicating the presence of any endocrine-disrupting pharmaceuticals of concern,
+or their active metabolites, in treated wastewater, the department shall initiate
+research on the possible effects that the endocrine-disrupting pharmaceuticals of
+concern, or their active metabolites, may have on wildlife in this state, particularly
+aquatic wildlife.
+(5) Within fifteen (15) days immediately following receipt of test results
+indicating the presence of any endocrine-disrupting pharmaceuticals of concern,
+or their active metabolites, in treated drinking water, the department shall initiate
+research on the possible effects that the endocrine-disrupting pharmaceuticals of
+concern, or their active metabolites, may have on human health and fertility,
+particularly children and men and women of childbearing age.
+(6) The department shall report the results of any research required by
+subdivision (c)(4) or (c)(5) to each member of the general assembly as soon as
+practicable.
+- 4 - 000076
+
+SECTION 3.
+(a) The Tennessee board of water quality, oil and gas shall promulgate rules,
+including emergency rules, to effectuate this act, as it pertains to public water systems,
+as defined in § 68-221-703. The rules must be promulgated in accordance with the
+Uniform Administrative Procedures Act, compiled in Tennessee Code Annotated, Title 4,
+Chapter 5.
+(b) The commissioner of environment and conservation shall promulgate rules,
+including emergency rules, to effectuate this act, as it pertains to wastewater facilities, as
+defined in § 68-221-1003. The rules must be promulgated in accordance with the
+Uniform Administrative Procedures Act, compiled in Tennessee Code Annotated, Title 4,
+Chapter 5.
+SECTION 4. This act takes effect upon becoming a law, the public welfare requiring it.
+- 5 - 000076
