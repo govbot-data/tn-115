@@ -1,0 +1,32 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 22
+By Clemmons
+AN ACT to amend Tennessee Code Annotated, Title 7;
+Title 55; Title 65 and Title 67, relative to
+autonomous vehicles.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 55, Chapter 30, Part 1, is amended by
+adding the following as a new section:
+55-30-109.
+(a) Except as provided in subsection (b), the owner of an ADS-operated vehicle
+driven or operated on streets and highways in this state with the automated driving
+system engaged shall register and procure a Tennessee certificate of registration and
+registration plate for the vehicle and pay the same fees as are required for
+conventionally operated vehicles under § 55-4-111 or § 55-4-112, or otherwise required
+under chapter 4 of this title.
+(b) Subsection (a) does not apply to a nonresident owner of an ADS-operated
+vehicle that is a passenger motor vehicle not operated for hire or commercial purposes,
+registered in another state, and authorized by § 55-4-120(a) to operate upon the streets
+and highways of this state for a period of thirty (30) consecutive days without the
+necessity of having to register the vehicle in this state.
+SECTION 2. This act takes effect July 1, 2027, the public welfare requiring it.
+HB0022
+000285
+- 1 -

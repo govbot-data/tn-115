@@ -1,0 +1,89 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 21
+By Clemmons
+AN ACT to amend Tennessee Code Annotated, Title 47,
+Chapter 18, Part 1, relative to algorithmic pricing.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 47, Chapter 18, Part 1, is amended by
+adding the following as a new section:
+47-18-142. Algorithmic pricing prohibited.
+(a) As used in this section:
+(1) "Algorithm" means a computational automated process conducted by
+an artificial intelligence system that uses a set of machine- or human-based
+inputs, or both, to define a sequence of operations;
+(2) "Consumer" means a natural person who is seeking or has solicited
+to purchase, lease, or receive a good or service for personal, family, or
+household use;
+(3) "Dynamic pricing" means pricing that fluctuates in real time
+dependent on conditions;
+(4) "Entity" means a natural person, firm, organization, partnership,
+association, corporation, or any other entity domiciled or doing business in this
+state;
+(5) "Personal data":
+(A) Means any data that identifies or could reasonably be linked
+with, directly or indirectly, a specific consumer or device; and
+(B) Does not include location or traffic data that is used solely to
+calculate the fare based on mileage and trip duration between the
+HB0021
+000286
+- 1 -
+
+passenger's pickup and drop-off locations for a prearranged ride, as
+defined in § 65-15-301, or by a taxi, limousine, or other for-hire vehicle
+regulated pursuant to § 7-51-1003; and
+(6) "Personalized algorithmic pricing" means dynamic pricing set by an
+algorithm that uses a consumer's personal data to generate an individualized,
+consumer-specific price for the consumer.
+(b) An entity shall not set the price of a specific good or service for a consumer
+in this state using personalized algorithmic pricing.
+(c) Subsection (b) does not apply to:
+(1) An entity that is subject to the insurance law of this state;
+(2) A financial institution or affiliate of a financial institution, both as
+defined in 15 U.S.C. § 6809, to the extent that the financial institution or affiliate
+is subject to Title V of the federal Gramm-Leach-Bliley Act (15 U.S.C. § 6801 et
+seq.);
+(3) A state or national bank, a savings and loan association, savings
+bank, credit union, industrial loan and thrift company, or mortgage lender;
+(4) An air carrier, as defined in 49 U.S.C. § 40102;
+(5) A price that is offered to a consumer with whom an entity has an
+existing or prior business relationship, including:
+(A) A modification to an existing subscription-based contract or
+agreement;
+(B) A retention offer or targeted incentive offered by an entity for
+the purpose of retaining a consumer;
+(C) A win-back offer or targeted pricing incentive offered by an
+entity for the purpose of re-engaging a lapsed consumer;
+- 2 - 000286
+
+(D) An upgrade or downgrade offer for an existing service; or
+(E) Bundle pricing based on the consumer's current or previous
+service agreement;
+(6) A price that is lower than the price otherwise available to the
+consumer for the same good or service at the time of the transaction, including a
+price offered through a loyalty program, membership program, subscription
+program, mobile application, coupon, promotional code, cross-sell or bundled
+discount, or other discount program; and
+(7) A service provided by a qualified mental health professional, as
+defined in § 33-1-101.
+(d) A violation of subsection (b) constitutes a violation of the Tennessee
+Consumer Protection Act of 1977, compiled in this part. A violation of subsection (b)
+constitutes an unfair or deceptive act or practice affecting trade or commerce and is
+subject to the penalties and remedies as provided in this part.
+(e) This section does not limit any other criminal or civil liability such entity may
+be subject to under law.
+SECTION 2. Tennessee Code Annotated, Section 47-18-104(b), is amended by adding
+the following as a new subdivision:
+( ) Violating § 47-18-142;
+SECTION 3. The heading in this act is for reference purposes only and does not
+constitute a part of the law enacted by this act. However, the Tennessee Code Commission is
+requested to include the heading in any compilation or publication containing this act.
+SECTION 4. This act takes effect July 1, 2027, the public welfare requiring it, and
+applies to conduct occurring on or after that date.
+- 3 - 000286
