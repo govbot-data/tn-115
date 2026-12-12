@@ -1,0 +1,21 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 5
+By Walley
+AN ACT to amend Tennessee Code Annotated, Title 67,
+Chapter 6, relative to taxation.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 67-6-106, is amended by deleting the
+language "on or before February 1, 2020, and on or before February 1 of each subsequent year
+until February 1, 2030" and substituting instead "on or before January 15 of each year until
+January 15, 2030".
+SECTION 2. This act takes effect upon becoming a law, the public welfare requiring it.
+SB0005
+000253
+- 1 -
