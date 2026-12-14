@@ -1,0 +1,39 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 39
+By Martin G
+AN ACT to amend Tennessee Code Annotated, Title 4;
+Title 9 and Title 47, Chapter 18, relative to
+consumer protection.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 4, Chapter 1, Part 4, is amended by
+adding the following as a new section:
+(a) An entity or agency of this state selling or offering for sale goods or services
+shall:
+(1) Not require a buyer to pay using credit, or prohibit cash as payment,
+in order to purchase the goods or services; and
+(2) Accept legal tender when offered by the buyer as payment.
+(b) A person aggrieved by a violation of subsection (a) may bring a cause of
+action in a court of competent jurisdiction for injunctive relief, actual damages, and other
+remedies deemed appropriate by the court.
+SECTION 2. Tennessee Code Annotated, Section 47-18-104(b), is amended by adding
+the following as a new subdivision:
+( ) Failing to post in a clear and conspicuous manner, or otherwise provide clear
+and conspicuous notice to a consumer, that a business does not accept cash payments
+before the consumer completes a transaction:
+(A) At a physical location for the purchase of a good or service; or
+(B) Online for the purchase of a good or service, including of a ticket for
+use at a physical location that does not accept cash;
+SECTION 3. This act takes effect July 1, 2027, the public welfare requiring it, and
+applies to conduct occurring on or after that date.
+HB0039
+000818
+- 1 -
