@@ -1,0 +1,39 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE JOINT RESOLUTION 5
+By Pody
+A RESOLUTION to affirm the State of Tennessee's support for the
+State of Israel, our greatest friend and ally in the
+Middle East.
+WHEREAS, the State of Israel, the only democracy in the Middle East, is the greatest
+friend, ally, and strategic partner of the United States in the region; and
+WHEREAS, there is a strong historic fellowship of religious, cultural, economic,
+business, social, governmental, and educational relationships between the United States of
+America, the State of Tennessee, and the State of Israel; and
+WHEREAS, Israel is a valued economic partner of the State of Tennessee. In 2025,
+Tennessee exported $95.7 million worth of manufactured goods to Israel. Since 2021,
+Tennessee exports to Israel have totaled more than $442 million, and Israel now ranks as
+Tennessee's fortieth leading trading partner; and
+WHEREAS, the continued cooperation between the State of Tennessee and Israel is
+mutually beneficial and of significant importance; and
+WHEREAS, 2027 marks seventy-nine years of robust United States and Israel relations,
+reflected in the relations between the State of Tennessee and Israel, a special relationship
+based on mutually shared democratic values, common strategic interests, and moral bonds of
+friendship and mutual respect; and
+WHEREAS, once again, we recognize the importance of expressing our unabridged
+support for the Jewish people and the State of Israel's right to exist and its right to free trade;
+now, therefore,
+BE IT RESOLVED BY THE SENATE OF THE ONE HUNDRED FIFTEENTH GENERAL
+ASSEMBLY OF THE STATE OF TENNESSEE, THE HOUSE OF REPRESENTATIVES
+CONCURRING, that we hereby affirm the State of Tennessee's support for the State of Israel.
+SJR0005
+000656
+- 1 -

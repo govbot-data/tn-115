@@ -1,0 +1,196 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 40
+By Maberry
+AN ACT to amend Tennessee Code Annotated, Title 62,
+Chapter 38; Title 63 and Title 68, relative to
+tattoos.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 62, Chapter 38, is amended by adding
+the following as a new part:
+62-38-101. Short title.
+This part is known and may be cited as the "Tennessee Non-Laser Tattoo
+Removal Act."
+62-38-102. Legislative findings.
+(a) The general assembly finds and declares that:
+(1) Tattooing is a regulated profession in this state and a tattoo artist is
+trained and licensed to work with tattoo needle cartridges and tattooing
+equipment;
+(2) Non-laser tattoo removal technology has been developed that utilizes
+tattoo needle cartridges and a controlled technique to address tattoo pigment
+within the skin;
+(3) Unlike laser tattoo removal, non-laser tattoo removal does not utilize
+laser energy, heat, or light-based pigment fragmentation;
+(4) The procedure utilizes technology and equipment familiar to the
+trained tattoo artist, including tattoo needle cartridges, and is performed within
+the superficial layers of the skin in which tattoo pigment is deposited;
+(5) A properly trained tattoo artist already possesses knowledge and
+practical experience relating to skin preparation, tattoo needle cartridges, sterile
+HB0040
+000787
+- 1 -
+
+technique, bloodborne pathogen precautions, sanitation, and the controlled use
+of tattoo equipment; and
+(6) Establishing a clear legal pathway for licensed tattoo artists to provide
+non-laser tattoo removal will allow consumers greater access to tattoo removal
+services while providing appropriate standards for education, safety, sanitation,
+informed consent, and professional conduct.
+(b) The purpose of this part is to clarify that the performance of non-laser tattoo
+removal by a properly licensed and trained tattoo artist is within the permitted scope of
+tattooing, subject to the requirements established by this part.
+62-38-103. Part definitions.
+As used in this part:
+(1) "Non-laser tattoo removal" means a procedure performed for the
+purpose of reducing or removing tattoo pigment through the controlled use of a
+non-laser device utilizing tattoo needle cartridges or substantially similar needle-
+based technology, and the procedure:
+(A) Does not utilize laser energy;
+(B) Does not utilize thermal laser energy to fragment tattoo
+pigment;
+(C) Does not utilize surgical excision;
+(D) Is performed using a controlled needle-cartridge technique;
+(E) Is limited to the superficial skin layers associated with the
+placement of tattoo pigment;
+(F) Only utilizes equipment and substances specifically
+manufactured and intended for non-laser tattoo removal; and
+- 2 - 000787
+
+(G) Is performed in accordance with established, system-specific
+treatment protocols and safety standards established pursuant to this
+part; and
+(2) "Tattoo artist" has the same meaning as defined in § 62-38-201.
+62-38-104. Authorization of licensed tattoo artists.
+A person holding a valid tattoo artist license, as described in § 62-38-204, may
+perform non-laser tattoo removal as long as the person:
+(1) Demonstrates competency in the operation of the equipment and
+applicable treatment protocols;
+(2) Uses appropriate sterile or single-use needle cartridges and supplies;
+(3) Obtains informed written consent before treatment; and
+(4) Performs the procedure only within the limitations established by this
+part and rules adopted pursuant to this part.
+62-38-105. Scope of practice.
+(a) A tattoo artist performing non-laser tattoo removal may:
+(1) Assess the tattoo and determine whether non-laser tattoo removal is
+an appropriate treatment;
+(2) Perform non-laser tattoo removal procedures;
+(3) Utilize the needle cartridges and equipment approved for the specific
+removal system;
+(4) Provide treatment-related aftercare instructions; and
+(5) Refer a client to a physician or other qualified healthcare professional
+when the client presents with a condition outside the tattoo artist's scope of
+practice.
+(b) A tattoo artist performing non-laser tattoo removal shall not:
+- 3 - 000787
+
+(1) Diagnose a medical condition; or
+(2) Prescribe medication.
+62-38-106. Training requirements.
+(a) Before performing non-laser tattoo removal, a tattoo artist must complete a
+documented training program covering, at a minimum, the following topics:
+(1) Operation of the specific non-laser removal system;
+(2) Tattoo anatomy and pigment placement;
+(3) Skin anatomy relevant to the procedure;
+(4) Tattoo needle-cartridge use;
+(5) Treatment protocols;
+(6) Contraindications and client screening;
+(7) Sanitation and infection control;
+(8) Bloodborne pathogen precautions;
+(9) Personal protective equipment;
+(10) Informed consent;
+(11) Treatment-area preparation;
+(12) Aftercare;
+(13) Recognition of adverse reactions; and
+(14) Appropriate referral when a medical evaluation is necessary.
+(b) Training must include both theoretical education and hands-on practical
+instruction.
+(c) A tattoo artist shall complete system-specific training and demonstrate
+practical competency for each non-laser tattoo removal system utilized by the tattoo
+artist. A manufacturer or a qualified training provider may provide training as long as the
+training meets the standards established by the department of health.
+- 4 - 000787
+
+62-38-107. Sanitation and infection control.
+(a) Each tattoo artist performing a non-laser tattoo removal shall comply with the
+sanitation, sterilization, bloodborne pathogen, and infection-control requirements
+applicable to tattooing establishments and tattoo artists in this state.
+(b) All needle cartridges intended for single use must be sterile and disposed of
+appropriately following each procedure.
+(c) Treatment surfaces and reusable equipment must be cleaned and disinfected
+in accordance with any applicable rules and manufacturer instructions.
+62-38-108. Consent and acknowledgement.
+Before beginning a non-laser tattoo removal procedure, the tattoo artist must
+obtain from a client:
+(1) Written informed consent of the nature of the non-laser removal
+procedure; and
+(2) Written acknowledgement of the following:
+(A) The expected treatment and healing considerations;
+(B) The potential of multiple treatments being necessary;
+(C) The potential risks and adverse reactions;
+(D) The aftercare requirements; and
+(E) The individual results of the procedure may vary.
+62-38-109. Equipment.
+(a) A tattoo artist shall perform non-laser tattoo removal only with equipment
+intended by the manufacturer for the purpose of tattoo pigment removal.
+(b) The tattoo artist shall operate the equipment in accordance with the
+manufacturer's instructions and any applicable rules.
+- 5 - 000787
+
+(c) The use of a tattoo needle cartridge or similar needle-based technology for
+non-laser tattoo removal does not, by itself, cause the procedure to be classified as a
+medical or surgical procedure when performed within the scope established by this part.
+(d) A tattoo artist shall not utilize homemade, adulterated, or unauthorized
+removal substances or modify a manufacturer's formulation or treatment protocol in a
+manner inconsistent with applicable safety standards.
+62-38-110. Consumer protection.
+(a) A tattoo artist shall not guarantee complete tattoo removal or make false or
+misleading claims regarding expected results.
+(b) Advertising for non-laser tattoo removal must clearly identify the procedure
+and must accurately represent the tattoo artist's qualifications and training.
+62-38-111. Medical referral.
+(a) This part does not prohibit a tattoo artist from referring a client to a physician
+or other licensed healthcare professional when the artist believes a medical evaluation is
+appropriate.
+(b) A tattoo artist shall not attempt to treat a suspected infection, disease, or
+other medical condition outside the artist's lawful scope of practice.
+62-38-112. Rules.
+(a) The department of health shall promulgate rules to effectuate this part. The
+rules must be promulgated in accordance with the Uniform Administrative Procedures
+Act, compiled in title 4, chapter 5.
+(b) Rules promulgated pursuant to subsection (a) must:
+(1) Include reasonable requirements relating to:
+(A) Training;
+(B) Sanitation;
+- 6 - 000787
+
+(C) Infection control;
+(D) Equipment;
+(E) Client records;
+(F) Informed consent;
+(G) Continuing education; and
+(H) Reporting of significant adverse events;
+(2) Distinguish between laser-based tattoo removal and non-laser tattoo
+removal;
+(3) Be based upon the actual characteristics and risks of the technology;
+(4) Reasonably be necessary to protect public health and safety and
+proportionate to the demonstrated risks of the procedure; and
+(5) Must not unnecessarily restrict the use of a particular manufacturer,
+product, or technology that satisfies the applicable safety standards.
+62-38-113. Effect on existing tattoo licensure.
+This part does not diminish or otherwise alter the existing licensing requirements
+applicable to tattoo artists or tattoo establishments, as described in part 2 of this chapter.
+SECTION 2. The headings in this act are for reference purposes only and do not
+constitute a part of the law enacted by this act. However, the Tennessee Code Commission is
+requested to include the headings in a compilation or publication containing this act.
+SECTION 3. For the purposes of promulgating rules, this act takes effect upon
+becoming a law, the public welfare requiring it. For all other purposes, this act takes effect
+October 1, 2027, the public welfare requiring it.
+- 7 - 000787

@@ -1,0 +1,46 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 20
+By Lowe
+AN ACT to amend Tennessee Code Annotated, Title 54,
+Chapter 7, relative to assistance between county
+road departments.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 54, Chapter 7, Part 1, is amended by
+adding the following as a new section:
+(a) Notwithstanding § 54-7-202 or another law to the contrary, in the event the
+governor declares a state of emergency or issues a disaster declaration pursuant to §
+58-2-107, the chief administrative officer may request a chief administrative officer in a
+contiguous county for assistance with:
+(1) The removal of debris from county roads and bridges and other
+transportation infrastructure of the county, including clearing, removing, and
+disposing of debris. As used in this subdivision (a)(1), "debris" includes
+damaged automobiles, as well as vegetative debris, construction and demolition
+debris, sand, dirt, gravel, pebbles, and boulders;
+(2) The repair or replacement of county roads and bridges and other
+transportation infrastructure of the county; and
+(3) The repair or replacement of machinery, vehicles, equipment, and
+materials owned or operated by the county road department.
+(b) The request must be in writing and delivered to the chief administrative
+officer in the contiguous county by standard mail or electronic mail, and must specify a
+period of time for which assistance is requested.
+SB0020
+000728
+- 1 -
+
+(c) Upon receiving a request for assistance, the chief administrative officer in the
+contiguous county may authorize or otherwise provide the assistance for the time period
+set forth in the request.
+(d) The requesting and aiding chief administrative officers shall determine prior
+to commencement of the assistance whether all or part of the cost of the assistance will
+be reimbursed to the aiding county road department.
+SECTION 2. This act takes effect upon becoming a law, the public welfare requiring it.
+- 2 - 000728

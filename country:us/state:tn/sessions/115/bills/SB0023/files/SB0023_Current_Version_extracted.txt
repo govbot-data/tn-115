@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 23
+By Lamar
+AN ACT to amend Tennessee Code Annotated, Title 4;
+Title 56; Title 63; Title 68 and Title 71, relative to
+screening for maternal postpartum depression.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. This act is known and may be cited as the "Postpartum Depression
+Screening at Well-Child Visits Act."
+SECTION 2. Tennessee Code Annotated, Title 71, Chapter 5, Part 1, is amended by
+adding the following as a new, appropriately designated section:
+(a) As used in this section:
+(1) "Caregiver" means an individual who is within twelve (12) months of
+giving birth;
+(2) "Health benefit plan" means health insurance coverage as defined in
+§ 56-7-109;
+(3) "Health insurer" means a health insurance entity as defined in § 56-7-
+109;
+(4) "Healthcare provider" means a person who is licensed, registered,
+certified, or authorized or permitted by the laws of this state to administer health
+care in the ordinary course of business or practice of a profession;
+(5) "Maternal postpartum depression screening" means a validated,
+evidence-based screening tool for maternal postpartum depression that is
+consistent with current standards of care and under the supervision of a
+healthcare provider, and administered in accordance with the recommendations
+of the American Academy of Pediatrics; and
+SB0023
+000235
+- 1 -
+
+(6) "TennCare health benefit plan" means a health benefit plan issued by
+a health insurer pursuant to an agreement with the bureau of TennCare to
+provide health insurance coverage for an enrollee in the medical assistance
+program.
+(b) A TennCare health benefit plan that is issued, amended, or renewed to take
+effect on or after January 1, 2028, by a health insurer shall provide coverage and
+reimbursement for an infant whose caregiver is screened for maternal postpartum
+depression during the infant's covered well-child visits.
+(c) The coverage for an infant described in subsection (b) shall include:
+(1) Periodic maternal postpartum depression screening for the infant's
+caregiver that is performed at the infant's well-child visits under the infant's health
+benefit plan;
+(2) Instruction to the caregiver on the results of the screening; and
+(3) Information about follow-up support for caregivers who may require
+further evaluation, referral, or treatment, including, when available, information
+about specific mental health professionals and community-based resources.
+(d) The division of TennCare shall collaborate with community organizations,
+healthcare providers, and local governments:
+(1) To increase awareness of the expanded coverage and eligibility; and
+(2) To assist individuals in applying for and maintaining benefits under
+this section.
+(e) A health insurer that issues a TennCare health benefit plan shall provide
+maternal postpartum depression screening to an enrollee's caregiver within the same
+scope, and at the same duration and frequency, that other TennCare benefits are
+provided to enrollees.
+- 2 - 000235
+
+(f) If utilization review, including, but not limited to, prior authorization is required,
+then the health insurer, nonprofit health service plan, health maintenance organization,
+utilization review entity, or a third party acting on behalf of an organization or entity
+subject to this section must approve or deny a prior authorization request and notify the
+enrollee's caregiver, the enrollee's healthcare provider, and each entity requesting
+authorization of the service within seventy-two (72) hours of a non-urgent request or
+within twenty-four (24) hours of an urgent request.
+(g) An enrollee's caregiver and participating provider must have access to a
+clear, readily accessible, and convenient process to request an exception to a coverage
+policy of, or an adverse utilization review by, a health insurer that issues a TennCare
+health benefit plan. The process must be made readily accessible on the public website
+of TennCare and each health insurer that issues TennCare health benefit plans.
+(h) The commissioner of finance and administration shall seek any necessary
+federal waivers, approvals, or funding to implement this section.
+(i) On or before January 1, 2029, and on or before January 1 each year
+thereafter, the director of TennCare shall submit a report to the chief clerks of each
+house of the general assembly on the number of individuals served, maternal health
+outcomes, and program costs from the expansion of services in this section.
+SECTION 3. This act takes effect upon becoming a law, the public welfare requiring it.
+- 3 - 000235

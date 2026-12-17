@@ -1,0 +1,21 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 27
+By Lowe
+AN ACT to amend Tennessee Code Annotated, Title 39,
+Chapter 17, relative to criminal offenses.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 39-17-417(j)(12), is amended by
+deleting "One hundred fifty (150) grams" and substituting "Fifty (50) grams".
+SECTION 2. This act takes effect July 1, 2027, the public welfare requiring it.
+SB0027
+000907
+- 1 -

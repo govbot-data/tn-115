@@ -1,0 +1,26 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 22
+By Pody
+AN ACT to amend Tennessee Code Annotated, Title 57,
+Chapter 7 and Title 63, Chapter 12, relative to the
+use of hemp-derived cannabinoid products within
+the practice of veterinary medicine.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 57-7-103, is amended by adding the
+following new subsection (c):
+(c) A licensed veterinarian, as that term is defined in § 63-12-103, is not required
+to obtain a retail license to prescribe, sell, or administer a hemp-derived cannabinoid
+product for use within the scope of the practice of veterinary medicine.
+SECTION 2. This act takes effect upon becoming a law, the public welfare requiring it.
+SB0022
+000562
+- 1 -

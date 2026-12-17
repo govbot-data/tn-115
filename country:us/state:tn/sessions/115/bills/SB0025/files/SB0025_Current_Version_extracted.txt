@@ -1,0 +1,43 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 25
+By Pody
+AN ACT to amend Tennessee Code Annotated, Title 9;
+Title 54; Title 55 and Title 67, relative to the
+allocation of sales tax revenue for the highway
+fund.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 67-6-103(v)(2), is amended by
+designating the existing subdivision as subdivision (v)(2)(A) and adding the following as a new
+subdivision (v)(2)(B):
+(B) Notwithstanding the allocations provided for in subsection (a), on July 1,
+2027, and on July 1 of each subsequent year, an amount of state sales tax received
+under this chapter from the sale, use, consumption, distribution, or storage for use or
+consumption of new or used motor vehicles in excess of base tax revenues must be
+earmarked and allocated to the highway fund in an amount equal to the incremental
+increase in such state sales tax in excess of base tax revenues.
+SECTION 2. Tennessee Code Annotated, Section 67-6-103(v)(1), is amended by
+deleting the subdivision and substituting instead:
+(1) As used in this subsection (v):
+(A) "Base tax revenues" means the revenues generated from the
+collection of state sales tax from the sale, use, consumption, distribution, or
+storage for use or consumption of new or used motor vehicles as of the end of
+the fiscal year of this state immediately prior to the year in which the highway
+fund is entitled to receive an allocation of tax revenue pursuant to subdivision
+(v)(2)(B); and
+SB0025
+000748
+- 1 -
+
+(B) "Motor vehicle" and "tire" have the same meanings as defined in §
+67-4-1602.
+SECTION 3. This act takes effect July 1, 2027, the public welfare requiring it.
+- 2 - 000748

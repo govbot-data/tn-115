@@ -1,0 +1,22 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 21
+By Lowe
+AN ACT to amend Tennessee Code Annotated, Title 2,
+relative to elections.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 2-1-116, is amended by deleting the
+language "not to exceed three (3) weeks" in subsection (a) and substituting instead "not to
+exceed two (2) weeks".
+SECTION 2. This act takes effect upon becoming a law, the public welfare requiring it.
+SB0021
+000730
+- 1 -
