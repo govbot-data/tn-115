@@ -52,6 +52,18 @@
       "_processing": {
         "log_file_created": "2026-12-10T21:10:13Z"
       }
+    },
+    {
+      "description": "Sponsor(s) Added.",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "sponsorship"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T11:51:06Z"
+      }
     }
   ],
   "sponsorships": [
@@ -100,7 +112,7 @@
     "division_id": "ocd-division/country:us/state:tn"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T21:10:13Z",
+    "logs_latest_update": "2026-12-17T11:51:06Z",
     "text_extraction_latest_update": "2026-12-12T20:58:13.890701Z",
     "text_extraction_from_logs_update": "2026-12-10T21:10:13Z"
   }
