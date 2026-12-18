@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 44
+By Baum
+AN ACT to amend Tennessee Code Annotated, Title 66,
+Chapter 27 and Title 67, Chapter 5, relative to
+property taxes.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 67-5-503, is amended by adding the
+following as a new subsection:
+(c)
+(1) Notwithstanding another law to the contrary, separate parcels of real
+property, including individual units, townhomes, or condominiums, established
+under a horizontal property regime, pursuant to § 66-27-103, that are separately
+deeded, capable of being sold independently, containing not more than one (1)
+rental or dwelling unit per parcel, and are used or held for use exclusively for
+residential dwelling purposes must be classified as residential property for
+purposes of ad valorem taxation.
+(2) Classification under subdivision (c)(1) is determined solely by the
+physical characteristics and actual residential use of each individual parcel. A
+parcel described in subdivision (c)(1) must not be classified or reclassified as
+industrial and commercial property solely because:
+(A) The parcel is leased to a residential tenant or generates rental
+income for the owner;
+(B) Multiple separate parcels are owned by the same person; or
+(C) The owner is a business or legal entity.
+HB0044
+000460
+- 1 -
+
+(3) Separate parcels, as described in subdivision (c)(1), owned by the
+same person must not be aggregated to constitute real property containing two
+(2) or more rental units.
+(4) For purposes of this subsection (c), "person" means an individual,
+partnership, corporation, organization, association, or other legal entity.
+SECTION 2. This act takes effect upon becoming a law, the public welfare requiring it,
+and applies to all open tax years, pending appeals, and to tax years beginning on or after
+January 1, 2028.
+- 2 - 000460

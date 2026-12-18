@@ -1,0 +1,30 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 29
+By Massey
+AN ACT to amend Tennessee Code Annotated, Title 67,
+Chapter 6, relative to sales tax exemptions.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 67, Chapter 6, Part 3, is amended by
+adding the following as a new section:
+(a) There is exempt from the tax imposed by this chapter the sale of items
+produced by and services provided by:
+(1) The University of Tennessee extension;
+(2) The University of Tennessee Institute of Public Service; and
+(3) The Tennessee State University cooperative extension program.
+(b) Notwithstanding this title, the University of Tennessee and Tennessee State
+University are exempt from the reporting requirements of this chapter and chapter 1 of
+this title for the sale of those items and services by the programs identified in subsection
+(a).
+SECTION 2. This act takes effect July 1, 2027, the public welfare requiring it.
+SB0029
+000104
+- 1 -

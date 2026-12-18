@@ -1,0 +1,107 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 45
+By Cepicky
+AN ACT to amend Tennessee Code Annotated, Title 49,
+relative to credit recovery in high schools.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 49-6-2202(a), is amended by
+designating the existing language as subdivision (a)(1) and adding the following as a new
+subdivision:
+(2)
+(A) The commission, in consultation with the department of education,
+shall develop and implement a plan for the commission to review and submit to
+the state board of education for approval textbooks and instructional materials for
+public schools in this state to use for each credit recovery course in a subject
+area for which an end-of-course examination is administered.
+(B) The commission shall publish the materials submitted to the state
+board pursuant to subdivision (a)(2)(A) in accordance with the rules, policies, and
+procedures of the state publications committee and on the commission's website.
+SECTION 2. Tennessee Code Annotated, Section 49-6-2206(a), is amended by
+deleting the subsection and substituting:
+(a)
+(1)
+(A) Except as provided in subdivision (a)(1)(B), an LEA shall not
+use or permit to be used in any school any textbooks and instructional
+materials upon any subject to the exclusion of the textbooks and
+HB0045
+000721
+- 1 -
+
+instructional materials listed by the commission and approved by the state
+board of education.
+(B) Subdivision (a)(1)(A) does not apply to textbooks and
+instructional materials:
+(i) Previously listed and purchased with public funds; or
+(ii) Used for a credit recovery course for which the state
+board of education has not yet approved the adoption of textbooks
+and instructional materials pursuant to § 49-6-2202(a)(2).
+(2) Upon application of the local board of education, the state board of
+education may waive the restriction in subdivision (a)(1)(A) when, in the state
+board's judgment, the unique or unusual needs of the LEA require it. In making
+waiver determinations, the state board of education must receive assistance from
+the department of education. The state board shall outline in its rules specific
+timeframes when waiver applications may be submitted by a local board of
+education; provided, that the state board shall allow applications to be submitted
+outside of the established timeframes in emergency circumstances, as defined
+by the state board in its rules. A public charter school may request a waiver for
+the use of textbooks and instructional materials in accordance with § 49-13-111.
+SECTION 3. Tennessee Code Annotated, Title 49, Chapter 6, Part 4, is amended by
+adding the following as a new section:
+(a) As used in this section, "credit recovery" means a course-specific, standards-
+based extended learning opportunity for students in any of the grades nine through
+twelve (9-12) who have previously been unsuccessful in mastering the standards
+required to receive course credit or promotion to the next grade level.
+- 2 - 000721
+
+(b) Each LEA and public charter school that serves students in any of the grades
+nine through twelve (9-12) shall adopt and implement a credit recovery policy that
+complies with the requirements in this section and the rules and policies adopted by the
+state board of education.
+(c) A student enrolled in an LEA or public charter school may only complete two
+(2) credit recovery courses per school year.
+(d) If a student requires more than two (2) credit recovery courses per school
+year, then the LEA shall offer the student the opportunity to take additional credit
+recovery courses during summer school.
+(e) An LEA or public charter school shall not allow a student to complete more
+than ten (10) credit recovery courses in high school.
+(f) Each LEA and public charter school that serves students in grades nine
+through twelve (9-12) and offers such students credit recovery courses shall comply with
+§ 49-6-2206(a).
+(g) Each LEA and public charter school that serves students in grades nine
+through twelve (9-12) shall submit an annual credit recovery report to the department of
+education that includes, for the most recent school year:
+(1) A list of the credit recovery courses offered;
+(2) The number of students who attempted a credit recovery course;
+(3) The number of attempts each student required to successfully
+complete each credit recovery course attempted;
+(4) The name of a third party under contract with the LEA or public
+charter school for the third party to provide credit recovery courses, if any; and
+(5) Any additional information regarding credit recovery courses
+requested by the department.
+- 3 - 000721
+
+(h) The department shall compile the data submitted pursuant to subsection (g)
+into a report and publish the report on the department's website. The report must be in a
+format that is accessible to other state entities that seek to use the data for reporting and
+research about credit recovery.
+(i) After the 2029-2030 school year, the office of research and education
+accountability (OREA) in the office of the comptroller of the treasury shall conduct a
+study of credit recovery practices in this state, including any changes to such practices
+resulting from the implementation of this section. The OREA shall submit a report
+detailing the findings from its study to the education committee of the senate and the
+committee of the house of representatives having jurisdiction over credit recovery.
+(j) The state board of education may promulgate rules regarding credit recovery.
+The rules must be promulgated in accordance with the Uniform Administrative
+Procedures Act, compiled in title 4, chapter 5.
+SECTION 4. This act takes effect July 1, 2027, the public welfare requiring it, and
+applies to the 2027-2028 school year and each school year thereafter.
+- 4 - 000721
