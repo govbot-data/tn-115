@@ -1,0 +1,53 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 47
+By Baum
+AN ACT to amend Tennessee Code Annotated, Title 49,
+relative to education.
+WHEREAS, the General Assembly aims to be financially responsible; and
+WHEREAS, the General Assembly wants the HOPE Scholarship to be fiscally solvent;
+and
+WHEREAS, the HOPE Scholarship is under increasing financial pressure; now,
+therefore,
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 49-4-907(3)(A), is amended by
+deleting "grade point average of at least 3.0" and substituting "grade point average of at least
+3.25".
+SECTION 2. Tennessee Code Annotated, Section 49-3-105(a)(1), is amended by
+deleting the subdivision and substituting:
+(1) The base funding amount minus the limitations the student generates
+pursuant to subsection (g);
+SECTION 3. Tennessee Code Annotated, Section 49-3-105, is amended by adding the
+following as a new subsection:
+(g) If a secondary student is enrolled in a postsecondary course taught by a
+postsecondary educator and the postsecondary course is creditable toward high school
+completion and a postsecondary diploma or certificate or an associate or baccalaureate
+degree, then the student generates a lower base funding amount using the following
+calculations:
+HB0047
+000496
+- 1 -
+
+(1) A student enrolled in one (1) postsecondary course in a semester
+generates five percent (5%) less of the base funding amount;
+(2) A student enrolled in two (2) postsecondary courses generates ten
+percent (10%) less of the base funding amount;
+(3) A student enrolled in three (3) postsecondary courses in a semester
+generates fifteen percent (15%) less of the base funding amount;
+(4) A student enrolled in four (4) postsecondary courses in a semester
+generates twenty percent (20%) less of the base funding amount;
+(5) A student enrolled in five (5) postsecondary courses in a semester
+generates twenty-five percent (25%) less of the base funding amount; and
+(6) A student enrolled in six (6) postsecondary courses or more in a
+semester generates thirty percent (30%) less of the base funding amount.
+SECTION 4. This act takes effect July 1, 2027, the public welfare requiring it, and
+applies to the 2028-2029 school year and each school year thereafter.
+- 2 - 000496

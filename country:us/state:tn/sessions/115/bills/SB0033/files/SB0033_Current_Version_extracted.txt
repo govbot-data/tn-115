@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 33
+By Hatcher
+AN ACT to amend Tennessee Code Annotated, Title 39,
+relative to unmanned aircraft.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 39-13-903(a)(6), is amended by
+deleting the subdivision.
+SECTION 2. Tennessee Code Annotated, Section 39-13-903(b)(1), is amended by
+deleting the language "(a)(1)-(6)" and substituting "(a)(1)-(5)".
+SECTION 3. Tennessee Code Annotated, Section 39-16-201(b), is amended by adding
+the following as a new subdivision:
+(3) Knowingly use an unmanned aircraft over any portion of a property that
+includes a correctional facility. As used in this section, "unmanned aircraft" means the
+same as defined in § 39-13-901. This subdivision (b)(3) does not apply to the use of an
+unmanned aircraft by:
+(A) Any branch of the United States military, the military forces of this
+state, or the department of Tennessee emergency management agency;
+(B) The department of correction or a private provider contracted with the
+department to operate a correctional facility; or
+(C) A law enforcement officer or other state or local government official
+engaged in official duties.
+SECTION 4. Tennessee Code Annotated, Section 39-16-201(c), is amended by adding
+the following new subdivision:
+(4) A violation of subdivision (b)(3) is a Class E felony.
+SB0033
+000009
+- 1 -
+
+SECTION 5. Tennessee Code Annotated, Section 39-16-201, is amended by adding
+the following as a new subsection:
+(d) A correctional facility employee may disable an unmanned aircraft that is
+operating over property that includes a correctional facility in violation of subdivision
+(b)(3) to the extent consistent with federal law and regulations, including those of the
+federal communications commission. The correctional facility and the correctional
+facility employee are not liable for damage to the unmanned aircraft as a result of being
+disabled.
+SECTION 6. This act takes effect July 1, 2027, the public welfare requiring it.
+- 2 - 000009

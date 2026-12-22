@@ -1,0 +1,41 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 31
+By Hatcher
+AN ACT to amend Tennessee Code Annotated, Title 36
+and Title 37, relative to children.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 37-2-403, is amended by adding the
+following new subsection:
+(h) If a child's permanency plan includes a goal of adoption or permanent
+guardianship, then the agency must ensure that the child undergoes a mental health
+evaluation, if an evaluation has not been conducted within the previous one (1) year, and
+include the results of the evaluation in the child's permanency plan.
+SECTION 2. Tennessee Code Annotated, Section 37-2-415(a)(10), is amended by
+deleting the semicolon at the end of the subdivision and substituting instead:
+. As used in this subdivision (a)(10), "good reason" includes violent behavior or
+threatened violent behavior by the child, as documented by law enforcement;
+SECTION 3. Tennessee Code Annotated, Section 37-1-182, is amended by deleting the
+current language and substituting instead:
+(a) Notwithstanding § 37-1-151(b), if a child is taken into custody due to being
+adjudicated delinquent or a finding that the child is unruly and the child is not dependent
+and neglected, then the department shall not require the child's parent to pay for the
+expenses of caring for the child while in the custody of the department.
+(b) The department shall not bring an action against a parent for alleged
+abandonment based on reasonable actions taken to protect the parent or another
+member of the child's household from violent behavior or threatened violent behavior by
+the child, as documented by law enforcement.
+SB0031
+000011
+- 1 -
+
+SECTION 4. This act takes effect July 1, 2027, the public welfare requiring it.
+- 2 - 000011
