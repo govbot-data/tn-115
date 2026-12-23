@@ -1,0 +1,22 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+HOUSE BILL 46
+By Slater
+SENATE BILL 36
+By Lowe
+AN ACT to amend Tennessee Code Annotated, Title 49,
+relative to education.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 49-9-1410, is amended by deleting
+the section.
+SECTION 2. This act takes effect upon becoming a law, the public welfare requiring it.
+SB0036
+000557
+- 1 -

@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 50
+By Barrett
+AN ACT to amend Tennessee Code Annotated, Title 68,
+Chapter 32, relative to blood donations.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 68, Chapter 32, Part 1, is amended by
+adding the following as a new section:
+(a) As used in this section:
+(1) "Autologous blood donation" means a blood donation of an
+individual's own blood for future use by that individual;
+(2) "Blood bank" means a facility for the collection, processing, storage,
+or distribution of human blood, human blood components or derivatives, or the
+performance of transfusion or reinfusion procedures;
+(3) "Blood donation":
+(A) Means the donation of whole blood or blood products; and
+(B) Includes platelets, red blood cells, white blood cells, and
+serum;
+(4) "Directed blood donation" means a blood donation for which the
+product of the donation is designated for use by a specific patient in advance of a
+planned medical procedure; and
+(5) "Physician" means a doctor of medicine licensed pursuant to title 63,
+chapter 6, or a doctor of osteopathy licensed pursuant to title 63, chapter 9.
+(b) A blood bank shall comply with a physician's order prescribing for an
+individual an autologous blood donation or directed blood donation.
+HB0050
+000366
+- 1 -
+
+(c) A blood bank may charge a fee in an amount reasonable and necessary to
+cover the administrative cost to the blood bank of facilitating an autologous blood
+donation or directed blood donation ordered by a physician pursuant to subsection (b).
+(d) A hospital licensed under this title that facilitates blood donations shall allow
+an individual scheduled for a medical procedure to provide an autologous blood donation
+or directed blood donation that a physician orders for the procedure.
+(e) This section does not waive or modify any applicable federal or state
+requirement governing donor eligibility, blood collection, testing, screening, labeling,
+compatibility, processing, storage, transportation, or transfusion of blood or blood
+components.
+SECTION 2. This act takes effect July 1, 2027, the public welfare requiring it.
+- 2 - 000366

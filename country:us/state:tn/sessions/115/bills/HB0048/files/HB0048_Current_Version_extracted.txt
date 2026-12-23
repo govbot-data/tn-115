@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 48
+By Barrett
+AN ACT to amend Tennessee Code Annotated, Title 39;
+Title 40 and Title 52, relative to grooming.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 39-13-536, is amended by adding
+the following new subsection:
+(f)
+(1) A person commits the offense of grooming a vulnerable adult when
+the person engages in a course of grooming conduct directed at a vulnerable
+adult with the specific intent to:
+(A) Commit, or facilitate the commission by another person of, a
+sexual offense or violent sexual offense, as defined in § 40-39-202,
+against the vulnerable adult; or
+(B) Commit, or facilitate the commission by another person of,
+sexual exploitation of a vulnerable adult, as prohibited by § 39-15-512.
+(2) A violation of subdivision (f)(1) is:
+(A) A Class A misdemeanor; or
+(B) A Class D felony, if the course of grooming conduct includes
+one (1) or more predicate acts described in subdivision (a)(4)(D) or
+(a)(4)(E).
+SECTION 2. Tennessee Code Annotated, Section 39-13-536(a), is amended by
+deleting the language "minor" wherever it appears and substituting "minor or vulnerable adult"
+and by deleting the language "minor's" wherever it appears and substituting "minor's or
+vulnerable adult's".
+HB0048
+000648
+- 1 -
+
+SECTION 3. Tennessee Code Annotated, Section 39-13-536(a)(4), is amended by
+deleting the language "subsection (b)" and substituting "subsection (b) or subsection (f)".
+SECTION 4. Tennessee Code Annotated, Section 39-13-536(d), is amended by
+deleting subdivisions (d)(2)-(5) and substituting:
+(2) This section does not prohibit a person from engaging in any of the following:
+(A) Teaching curricula on human sexuality, sexual health, or sexually
+transmitted diseases in accordance with state law and applicable educational
+standards;
+(B) The diagnosis, examination, or treatment of a minor or vulnerable
+adult by a licensed healthcare provider acting within the scope of professional
+practice;
+(C) Communicating with a minor or vulnerable adult in the course of a
+lawful investigation to determine whether the minor is dependent, neglected, or
+abused or the vulnerable adult has been abused, neglected, or sexually
+exploited;
+(D) Age-appropriate conversations about puberty, human sexuality, or
+personal safety conducted by the minor's or vulnerable person's parent,
+guardian, or sibling;
+(E) Physical contact that is customary and appropriate to a legitimate
+professional, educational, athletic, or caregiving role; provided, that such contact
+is not part of a pattern of conduct undertaken with the intent described in
+subsection (b); or
+(F) Conduct by a law enforcement officer, or a person acting at the
+direction of a law enforcement officer, in the course of a lawful investigation or
+undercover operation.
+- 2 - 000648
+
+(3) The existence of a close personal, mentoring, educational, or religious
+relationship between an adult and a minor or vulnerable person shall not, without more,
+constitute evidence of grooming conduct or grooming intent under this section.
+(4) It is not a defense to a violation of this section that no sexual contact or
+sexual offense was completed or that the minor or vulnerable adult assented to or was
+unaware of the grooming conduct.
+(5) It is not a defense to a violation of this section that the minor or vulnerable
+adult consented to any predicate act or that the minor misrepresented the minor's age to
+the person.
+SECTION 5. Tennessee Code Annotated, Section 39-13-536(a), is amended by adding
+the following new subdivision:
+( ) "Vulnerable adult" means the same as defined in § 39-15-501;
+SECTION 6. This act takes effect July 1, 2027, the public welfare requiring it.
+- 3 - 000648

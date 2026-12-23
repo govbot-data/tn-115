@@ -1,0 +1,23 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 49
+By Barrett
+AN ACT to amend Tennessee Code Annotated, Title 39,
+Chapter 13, Part 5, relative to grooming.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 39-13-536(c)(3)(B), is amended by
+deleting the subdivision and substituting:
+(B) Cause or induce the minor to engage in simulated sexual activity that is
+patently offensive or sexual activity.
+SECTION 2. This act takes effect July 1, 2027, the public welfare requiring it.
+HB0049
+000025
+- 1 -

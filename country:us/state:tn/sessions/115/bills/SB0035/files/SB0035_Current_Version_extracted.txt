@@ -1,0 +1,62 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 35
+By Pody
+AN ACT to amend Tennessee Code Annotated, Title 39;
+Title 40 and Title 68, relative to abuse.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. This act is known and may be cited as the "Neveah's Law."
+SECTION 2. Tennessee Code Annotated, Title 39, Chapter 15, Part 4, is amended by
+adding the following new section:
+(a) A person commits an offense who, knowing that the person has a prior
+conviction for child abuse or child neglect or endangerment, in violation of § 39-15-401,
+or aggravated child abuse or aggravated child neglect or endangerment, in violation of §
+39-15-402, intentionally fails to notify the parent or guardian of a minor who is not related
+to the person by blood or marriage of the person's conviction before assuming
+caregiving responsibility for the minor.
+(b) A violation of subsection (a) is a Class A misdemeanor.
+(c) As used in this section, "caregiving responsibility" means employment that
+requires the person to care for a minor, babysitting, or other supervision while a minor's
+parent or guardian is not present for any period of time.
+SECTION 3. Tennessee Code Annotated, Section 40-39-401, is amended by adding
+the following new subdivision:
+( ) "Child abuse offender" means a person who has been convicted in this state
+of child abuse or child neglect or endangerment, pursuant to § 39-15-401, or aggravated
+child abuse or aggravated child neglect or endangerment, pursuant to § 39-15-402;
+SB0035
+001221
+- 1 -
+
+SECTION 4. Tennessee Code Annotated, Section 40-39-402, is amended by deleting
+the language "persistent domestic violence" wherever it appears in subsections (a) and (c) and
+substituting "persistent domestic violence or child abuse".
+SECTION 5. Tennessee Code Annotated, Section 40-39-402(d), is amended by adding
+the following new subdivision (d)(2) and redesignating the current subdivision (d)(2)
+appropriately:
+(2) If a person is convicted of child abuse or child neglect or endangerment,
+pursuant to § 39-15-401, or aggravated child abuse or aggravated child neglect or
+endangerment, pursuant to § 39-15-402, then the court shall order the defendant to
+register as a child abuse offender under this part.
+SECTION 6. Tennessee Code Annotated, Section 40-39-402(f), is amended by
+redesignating the subsection as subdivision (f)(1) and adding the following new subdivision
+(f)(2):
+(2) The TBI shall not remove from the registry the name and other identifying
+information of a child abuse offender required to register under this part.
+SECTION 7. Tennessee Code Annotated, Section 40-39-402(g), is amended by
+redesignating the current language as subdivision (g)(1) and adding the following new
+subdivision (g)(2):
+(2) This section applies only to persons convicted of child abuse or child neglect
+or endangerment, pursuant to § 39-15-401, or aggravated child abuse or aggravated
+child neglect or endangerment, pursuant to § 39-15-402, that occurred on or after July 1,
+2027.
+SECTION 8. This act takes effect July 1, 2027, the public welfare requiring it, and
+applies to acts committed on or after that date.
+- 2 - 001221

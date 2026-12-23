@@ -1,0 +1,27 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+SENATE BILL 35
+By Pody
+HOUSE BILL 51
+By Warner
+AN ACT to amend Tennessee Code Annotated, Section
+55-4-116, relative to registration fees.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 55-4-116(a)(2), is amended by
+deleting the subdivision and substituting:
+For hybrid electric vehicles and plug-in hybrid electric vehicles, on or after
+January 1, 2024, and prior to January 1, 2028, one hundred dollars ($100).
+SECTION 2. Tennessee Code Annotated, Section 55-4-116(b)(1), is amended by
+deleting the language "subdivisions (a)(1)(C) and (a)(2)(B)" and substituting the language
+"subdivision (a)(1)(C)".
+SECTION 3. This act takes effect July 1, 2027, the public welfare requiring it.
+HB0051
+000352
+- 1 -
