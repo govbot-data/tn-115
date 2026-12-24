@@ -1,0 +1,29 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 52
+By Giannini
+AN ACT to amend Tennessee Code Annotated, Title 67,
+Chapter 5, relative to property taxes.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 67-5-704(a)(2), is amended by
+deleting "one hundred seventy-five thousand dollars ($175,000)" and substituting "three
+hundred fifty thousand dollars ($350,000)".
+SECTION 2. Tennessee Code Annotated, Section 67-5-704(a)(3), is amended by
+deleting "one hundred seventy-five thousand dollars ($175,000)" and substituting "three
+hundred fifty thousand dollars ($350,000)".
+SECTION 3. Tennessee Code Annotated, Section 67-5-704(a)(4), is amended by
+deleting "one hundred seventy-five thousand dollars ($175,000)" and substituting "three
+hundred fifty thousand dollars ($350,000)".
+SECTION 4. This act takes effect upon becoming a law, the public welfare requiring it,
+and applies to tax years beginning on or after January 1, 2028.
+HB0052
+000911
+- 1 -
