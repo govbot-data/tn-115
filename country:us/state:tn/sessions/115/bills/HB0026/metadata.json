@@ -90,6 +90,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:10:13Z",
     "text_extraction_latest_update": "2026-12-12T20:58:11.844068Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:10:13Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:10:13Z",
+    "substance_rebuild": "tn/115:2027-01-01-tn-map-text"
   }
 }
